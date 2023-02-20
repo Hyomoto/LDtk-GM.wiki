@@ -1,1 +1,1 @@
-Welcome to the LDtk-GM wiki!
+Welcome to the LDtk-GM wiki!  Check out the sidebar for references to all of LDtk-GM's structures.
