@@ -8,6 +8,7 @@
 ## methods
 |Jump To|[`top`](#)|[open](#open)|[reload](#reload)|[listen](#listen)|[unlisten](#unlisten)|[signal](#signal)|[watch](#watch)|
 |---|---|-|-|-|-|-|-|
+
 > ### open( filename, [objectMap], [tilesetMap] )
 *Returns:* `bool` Whether or not an error occurred.
 
