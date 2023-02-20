@@ -1,6 +1,6 @@
 |Jump To|[`Go Back`](Home)|[Methods](#methods)|[Variables](#Variables)|[Macros](#macros)|
 |---|---|-|-|-|
-># LDtkLoader( verbose = false )
+>## LDtkLoader( verbose = false )
 |Name|Type|Purpose|
 |---|---|---|
 |verbose|`bool`|If true, will output additional messages.  Mainly for debugging.|
