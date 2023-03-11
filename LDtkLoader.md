@@ -6,7 +6,7 @@
 |verbose|`bool`|If true, will output additional messages.  Mainly for debugging.|
 
 ## methods
-|Jump To|[`top`](#)|[open](#open-filename-objectMap-tilesetMap-)|[reload](#reload-levelId-)|[listen](#listen-signal-method-)|[unlisten](#unlisten-signal-ref-)|[signal](#signal-signal-ref-)|[watch](#watch--)|
+|Jump To|[`top`](#)|[open](#open-filename-objectMap-tilesetMap-)|[reload](#reload-levelId-)|[listen](#listen-signal-method-)|[unlisten](#unlisten-signal-ref-)|[signal](#signal-signal-value-)|[watch](#watch--)|
 |---|---|-|-|-|-|-|-|
 
 > ### open( filename, [objectMap], [tilesetMap] )
